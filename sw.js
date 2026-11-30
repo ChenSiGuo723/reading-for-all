@@ -1,6 +1,6 @@
 // 離線支援：頁面先連網取最新版，連不上時用上次存下的版本。
 // assets/ 內的程式與錄音檔名含內容雜湊，不會變動，所以直接用快取；播放過的錄音之後離線也能聽。
-const CACHE = 'reading-for-all-v2';
+const CACHE = 'reading-for-all-v3';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
