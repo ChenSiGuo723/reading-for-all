@@ -5,3 +5,5 @@
 網站：https://chensiguo723.github.io/reading-for-all/
 
 這個儲存庫只放建置好的網站檔案。內容是家庭共讀的教育指引，不是醫療診斷。
+
+離線版（單一檔案，下載後直接打開）：https://chensiguo723.github.io/reading-for-all/offline.html
